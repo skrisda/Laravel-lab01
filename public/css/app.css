@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap');
+
+body {
+  font-family: 'Kanit', sans-serif;
+}
+  
+  a:link {
+    color: white;
+    text-decoration: none;
+  }
+  
+  a:visited {
+    color: white;
+    text-decoration: none;
+  }
+   
+  a:hover {
+    color: white;
+    text-decoration: none;
+  }
+   
+  a:active {
+    color: white;
+    text-decoration: none;
+  } 
