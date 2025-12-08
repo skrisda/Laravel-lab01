@@ -15,7 +15,7 @@ class AdminController extends Controller
 
     public function login(Request $request)
     {
-        // Validate the request
+        // Validate
         $request->validate([
             'admin_id' => 'required',
             'admin_password' => 'required',
